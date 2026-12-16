@@ -1,0 +1,11 @@
+# Artefactos interactivos en Claude
+
+> Qué es un artefacto en Claude (código, documento, página HTML, componente React, SVG o diagrama), dónde se ve, cómo se pide, se itera, se versiona, se comparte y se publica; cómo darle datos y qué puede y no puede hacer; y una galería de ejemplos completos, cada uno con su prompt, su resultado y sus iteraciones: tableros de indicadores con ritmo y proyección, un árbol de valor navegable, simuladores y calculadoras financieras, laboratorios interactivos, diagramas, formularios y encuestas, presentaciones y pequeñas herramientas internas. Termina con las buenas prácticas, el paso del artefacto al producto y cómo se combina Claude con proyectos, conectores y Claude Code.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/artefactos-en-claude/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/artefactos-en-claude/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/artefactos-en-claude/temario.md)
