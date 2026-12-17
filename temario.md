@@ -8,7 +8,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 # Tabla de contenido
 
-*Los 14 capítulos con sus secciones, sus laboratorios y sus prácticas. Está en revisión: todavía puede cambiar.*
+*Los 14 capítulos con sus secciones, sus laboratorios y sus prácticas.*
 
 > Versión en Markdown de la página, para leerla con un asistente de IA. Los laboratorios y diagramas interactivos están en https://aaramirez.github.io/artefactos-en-claude/temario.html.
 
@@ -18,14 +18,14 @@ Qué construye Claude cuando construye un artefacto, dónde se ve, cómo se pide
 
 ### 01. Qué es un artefacto: de la conversación a la herramienta que se toca
 
-Los tipos de artefacto (código, documento, página HTML, componente React, SVG y diagrama), dónde aparecen junto a la conversación y qué los distingue de una respuesta en texto.
+Lo que Claude construye para usar y no solo para leer (páginas, tableros, calculadoras, diagramas, documentos y presentaciones), los formatos por dentro, dónde aparecen y se guardan, y qué los distingue de una respuesta en texto.
 
 - La cocina y la mesa: la conversación es donde se habla, el artefacto es lo que queda servido para usar
 - Qué es un artefacto y qué no: una respuesta en texto, un fragmento de código y un artefacto no son lo mismo
-- Los tipos: documento, código, página HTML, componente de React (la biblioteca de interfaces más usada), imagen vectorial SVG (*Scalable Vector Graphics*) y diagrama
-- Dónde se ve: la vista previa junto al chat, el código por detrás y la diferencia entre mirarlo y editarlo
+- Qué se puede construir y con qué está hecho por dentro: página HTML, componente de React (la biblioteca de interfaces más usada), imagen vectorial SVG (*Scalable Vector Graphics*), diagrama, documento y presentación
+- Dónde se ve y dónde queda: junto a la conversación, en la biblioteca de artefactos, en el escritorio y en el celular
 - Cuándo conviene un artefacto y cuándo basta una respuesta: la prueba de «¿lo voy a tocar, copiar o reutilizar?»
-- Dónde se encuentran y qué plan se necesita: a verificar con la documentación vigente de Anthropic
+- Qué plan se necesita para cada cosa (crear, guardar datos, usar Claude dentro, compartir), según la documentación de Anthropic de diciembre de 2026
 - Los ocho ejemplos que recorre el curso, del tablero a la presentación
 
 **Laboratorios**
@@ -69,11 +69,11 @@ Cómo se mejora un artefacto con cambios pequeños, cómo se vuelve a una versi�
 
 - El escultor y el cincel: un cambio por vez, probar y seguir
 - Cambios pequeños y precisos: «el botón de la tarjeta 3», no «mejora el diseño»
-- Las versiones: ver el historial, volver atrás y comparar
-- Cuando el artefacto se rompe: pegar el mensaje de error y pedir el arreglo, y cuándo es mejor volver a empezar
+- Las versiones: deshacer un cambio, volver atrás y pedir un artefacto nuevo cuando se quiere otra dirección
+- Cuando el artefacto se rompe: el botón para que Claude lo arregle, pegar el mensaje de error y cuándo es mejor volver a empezar
 - Descargar, copiar el código y guardar el prompt como la fuente real del artefacto
-- Compartir: quién lo puede ver, quién lo puede abrir y quién puede editarlo; las opciones concretas, a verificar con la documentación vigente de Anthropic
-- Publicar para quien no tiene cuenta y la distinción entre compartir dentro de un equipo y publicar en abierto
+- Compartir: empieza privado; solo tú, personas invitadas, toda la organización o cualquiera con el enlace; y quién puede ver, comentar o editar
+- El enlace abierto y quien no tiene cuenta, lo que decide la organización en los planes de equipo y empresa, y copiar un artefacto ajeno para hacer tu propia versión
 - Un registro de cambios del artefacto: qué se pidió, qué se cambió y quién lo aprobó
 
 **Laboratorios**
@@ -100,8 +100,8 @@ Las maneras de darle datos a un artefacto, cuándo conviene incrustarlos y cómo
 - Archivos CSV (*Comma-Separated Values*, valores separados por comas) y Excel: subirlos, pedir que Claude los lea y verificar que los entendió bien
 - Datos de ejemplo contra datos reales: ventas sintéticas de Alimentos Ejemplo para probar sin exponer nada
 - Datos incrustados en el código: ventajas, caducidad y el riesgo de olvidar que son una foto
-- Datos que persisten: guardar lo que el usuario escribe entre una visita y otra y las opciones disponibles; a verificar con la documentación vigente de Anthropic
-- Datos que se actualizan: de pegar el CSV de cada mes a conectar una fuente (el límite está en el capítulo siguiente)
+- Datos que persisten: almacenamiento personal (cada quien ve lo suyo) y compartido (todos ven lo mismo), sus límites y el cuidado con lo sensible
+- Datos que se actualizan: de pegar el CSV de cada mes a leerlos con los conectores de cada persona (los límites, en el capítulo siguiente)
 - Limpiar antes de pedir: fechas, decimales, categorías duplicadas y celdas vacías
 
 **Laboratorios**
@@ -120,12 +120,12 @@ Las maneras de darle datos a un artefacto, cuándo conviene incrustarlos y cómo
 Dónde corre un artefacto, qué recursos tiene y a cuáles no accede, por qué algunas ideas se frenan, y cómo lo cambian los conectores y las evoluciones del producto.
 
 - El patio con reja: el artefacto corre aislado dentro de la página, no en tu computador ni en los servidores de la empresa
-- Qué suele poder: calcular, dibujar, reaccionar a los controles y usar bibliotecas habituales de gráficos e interfaz; la lista vigente, a verificar con la documentación de Anthropic
-- Qué suele no poder: tocar los archivos del computador, enviar correos, escribir en el ERP o hacer llamadas libres a otros servicios
-- Red y APIs (*Application Programming Interfaces*, interfaces de programación de aplicaciones): qué se puede pedir y qué las restricciones cambian de un momento a otro
+- Qué puede: calcular, dibujar, reaccionar a los controles, guardar datos, usar bibliotecas de gráficos e interfaz de unos pocos sitios autorizados y llamar a Claude y a los conectores de quien lo usa
+- Qué no puede: tocar los archivos del computador, llamar libremente a otros servicios, tener un servidor propio ni identificar por sí mismo a quien lo abre
+- Red y APIs (*Application Programming Interfaces*, interfaces de programación de aplicaciones): la reja, los sitios autorizados y el camino por los conectores
 - Almacenamiento: lo que se guarda, dónde y por cuánto tiempo, y lo que se pierde al cerrar
 - Tamaño y complejidad: un artefacto de 3.000 líneas se rompe más que uno de 300; dividir en piezas
-- Artefactos con IA adentro: pedirle a Claude que sea parte de la herramienta, con sus límites y su costo, a verificar con la documentación vigente
+- Artefactos con IA adentro: Claude como parte de la herramienta, sin claves y con el uso a cargo del plan de cada persona
 - Cómo cambian las capacidades: leer las notas de versión y reprobar los supuestos de hace seis meses
 
 **Laboratorios**
@@ -135,7 +135,7 @@ Dónde corre un artefacto, qué recursos tiene y a cuáles no accede, por qué a
 
 **Prácticas**
 
-- Abre en el navegador una página de ejemplo con un fallo de red simulado y mira cómo responde (la de este curso). Qué observar: qué mensaje ve la persona usuaria y qué le habría correspondido decir al artefacto
+- Abre en el navegador las herramientas para desarrolladores (F12) en un laboratorio de este curso, activa el modo sin conexión de la pestaña de red y recarga. Qué observar: qué deja de funcionar y qué mensaje le habría correspondido mostrar a un artefacto que depende de la red
 
 **La idea clave:** Un artefacto es una herramienta aislada y portátil: calcula, dibuja y responde; lo que toca sistemas de la empresa necesita otra solución.
 
@@ -251,7 +251,7 @@ Andrea Salas, de mercadeo y sin formación técnica, pide una encuesta de satisf
 - Los estados que se olvidan: error, campo obligatorio, éxito y vacío
 - Cuestionarios con puntaje: sumar, ponderar y mostrar un resultado que se explica
 - El resumen para quien responde y para quien analiza: gráficos de las respuestas de ejemplo
-- Lo que un artefacto no hace por sí solo: recoger respuestas de otras personas y guardarlas; las opciones, a verificar con la documentación vigente de Anthropic
+- Recoger respuestas de otras personas: el almacenamiento compartido, quién puede ver qué y por qué no es lo mismo que una herramienta de encuestas
 - Privacidad y el paso a una herramienta de formularios del mercado: qué preguntas no se hacen, dónde van los datos y cuándo la encuesta deja de ser un artefacto
 
 **Laboratorios**
@@ -267,14 +267,14 @@ Andrea Salas, de mercadeo y sin formación técnica, pide una encuesta de satisf
 
 ### 11. Ejemplo 6: presentaciones y pequeñas herramientas internas
 
-Andrea arma una presentación navegable y el equipo de Alimentos Ejemplo crea un comparador de proveedores, un checklist y un generador de fichas, con lo que cada una pide y cuándo dejan de bastar.
+Andrea arma una presentación navegable y el equipo de Alimentos Ejemplo crea un comparador de proveedores, una lista de verificación y un generador de fichas de producto, con lo que cada una pide y cuándo dejan de bastar.
 
 - La presentación como página: diapositivas navegables con teclado y sin descargar nada
 - El prompt de Andrea: estructura, mensaje por diapositiva, estilo de la marca y datos reales
 - Una idea por diapositiva, gráficos que se explican solos y notas del orador
 - Presentación interactiva: un deslizador o un filtro que se mueve en vivo frente a la audiencia
 - Exportar, imprimir y compartir: qué formatos hay y cuándo es mejor una presentación tradicional
-- Pequeñas herramientas internas: un comparador de proveedores, un checklist de lanzamiento y un generador de fichas
+- Pequeñas herramientas internas: un comparador de proveedores, una lista de verificación de lanzamiento y un generador de fichas de producto
 - Pedir la herramienta con el flujo completo: entrada, regla y salida, con ejemplos de lo que debe y no debe hacer
 - El problema de las herramientas que nadie mantiene: quién es el dueño, dónde vive el prompt y cada cuánto se revisa
 
@@ -347,7 +347,7 @@ Una visión general de cómo se combinan los artefactos con proyectos, conectore
 
 - La caja de herramientas: cada una resuelve un tipo distinto de trabajo
 - Proyectos: un espacio con instrucciones y archivos que se reutilizan entre conversaciones
-- Conectores: conectar Claude con otras aplicaciones de la empresa y qué cambia cuando los datos llegan solos; los conectores disponibles, a verificar con la documentación vigente
+- Conectores: conectar Claude con otras aplicaciones de la empresa y qué cambia cuando los datos llegan solos, también dentro de un artefacto
 - Claude Code: el agente que trabaja sobre los archivos y el repositorio desde la terminal, y cuándo conviene pasar a él
 - Un mismo pedido en tres herramientas: el tablero de Tomás como artefacto, como proyecto y como código en un repositorio
 - Automatización y agentes: del artefacto a un flujo que corre solo (a fondo en «Agentes personales» y «Plataforma agéntica empresarial»)

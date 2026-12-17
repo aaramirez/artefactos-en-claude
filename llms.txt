@@ -9,3 +9,29 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/artefactos-en-claude/temario.md)
+
+## Parte 1 · Qué es un artefacto y cómo pedirlo
+
+- [01. Qué es un artefacto](https://aaramirez.github.io/artefactos-en-claude/01-que-es-un-artefacto.md)
+- [02. Cómo pedirlo](https://aaramirez.github.io/artefactos-en-claude/02-como-pedir-un-artefacto.md)
+- [03. Iterar y compartir](https://aaramirez.github.io/artefactos-en-claude/03-iterar-versionar-y-compartir.md)
+
+## Parte 2 · Datos y límites
+
+- [04. Datos para un artefacto](https://aaramirez.github.io/artefactos-en-claude/04-datos-para-un-artefacto.md)
+- [05. Lo que pueden y no pueden](https://aaramirez.github.io/artefactos-en-claude/05-limites-de-los-artefactos.md)
+
+## Parte 3 · La galería de ejemplos completos
+
+- [06. Tablero con ritmo](https://aaramirez.github.io/artefactos-en-claude/06-tablero-con-ritmo-y-proyeccion.md)
+- [07. Árbol de valor navegable](https://aaramirez.github.io/artefactos-en-claude/07-arbol-de-valor-navegable.md)
+- [08. Simuladores y calculadoras](https://aaramirez.github.io/artefactos-en-claude/08-simuladores-y-calculadoras.md)
+- [09. Laboratorios y diagramas](https://aaramirez.github.io/artefactos-en-claude/09-laboratorios-y-diagramas.md)
+- [10. Formularios y encuestas](https://aaramirez.github.io/artefactos-en-claude/10-formularios-y-encuestas.md)
+- [11. Presentaciones y herramientas](https://aaramirez.github.io/artefactos-en-claude/11-presentaciones-y-herramientas-internas.md)
+
+## Parte 4 · Buenas prácticas y más allá del artefacto
+
+- [12. Buenas prácticas](https://aaramirez.github.io/artefactos-en-claude/12-buenas-practicas.md)
+- [13. Del artefacto al producto](https://aaramirez.github.io/artefactos-en-claude/13-del-artefacto-al-producto.md)
+- [14. Claude con otras herramientas](https://aaramirez.github.io/artefactos-en-claude/14-claude-con-otras-herramientas.md)
