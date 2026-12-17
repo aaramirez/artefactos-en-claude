@@ -413,7 +413,7 @@ Por fuera, un artefacto es lo que ves: un tablero, una calculadora, un dibujo. P
 - Un **diagrama** es un dibujo de cajas y flechas. Puede describirse con texto (por ejemplo, con una herramienta pública llamada Mermaid, que usarás en el capítulo 9) o dibujarse en SVG.
 - Un **documento** es texto largo con títulos, listas y tablas, que se edita directamente. Una **presentación** son diapositivas que se recorren con el teclado.
 
-La ayuda de Anthropic llama **plantillas** (*templates*) a los puntos de partida para documentos, presentaciones y otros: Docs, Slides y Design están en todos los planes; Data, en Pro en adelante; Sheets y Whiteboards, en beta y desde Pro; y Motion, en beta para Team y Enterprise. Este curso se concentra en las **páginas interactivas**, y los documentos y las presentaciones se tratan donde hacen falta. Las plantillas y todas las funciones del producto están en el curso hermano [«Claude de punta a punta»](https://aaramirez.github.io/funcionalidades-de-claude/temario.html), que está en preparación.
+La ayuda de Anthropic llama **plantillas** (*templates*) a los puntos de partida para documentos, presentaciones y otros: Docs, Slides y Design están en todos los planes; Data, en Pro en adelante; Sheets y Whiteboards, en beta y desde Pro; y Motion, en beta para Team y Enterprise. Este curso se concentra en las **páginas interactivas**, y los documentos y las presentaciones se tratan donde hacen falta. Las plantillas y todas las funciones del producto están en el curso hermano [«Claude de punta a punta»](https://aaramirez.github.io/funcionalidades-de-claude/); las plantillas, en su [capítulo 10](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html).
 
 *Diagrama: **Seis formatos y lo que verás por dentro.** Seis tarjetas, cada una con un formato (página HTML, componente de React, imagen SVG, diagrama, documento y presentación), una frase de qué es y un ejemplo del curso. Abajo, un recuadro con tres líneas de lo que verías escrito si abres una página HTML por dentro: nombres entre signos «menor que» y «mayor que», con el mismo texto que ves en pantalla.* ([ver el diagrama](https://aaramirez.github.io/artefactos-en-claude/01-que-es-un-artefacto.html#01-diagrama-3))
 
@@ -552,7 +552,7 @@ La idea clave: **Un artefacto es lo que construye Claude para que lo uses, no so
 - [Ayuda de Anthropic: compartir artefactos (inglés)](https://support.claude.com/en/articles/9547008-share-artifacts) · referencia
 - [Documentación de Claude Code: artefactos (inglés)](https://code.claude.com/docs/en/artifacts) · referencia
 - [«Anatomía de una página web»: los nombres para pedirle cambios a la IA](https://aaramirez.github.io/anatomia-de-una-pagina-web/) · curso hermano
-- [«Claude de punta a punta»: todas las funciones del producto](https://aaramirez.github.io/funcionalidades-de-claude/temario.html) · curso hermano, en preparación
+- [«Claude de punta a punta»: todas las funciones del producto](https://aaramirez.github.io/funcionalidades-de-claude/) · curso hermano
 
 ---
 
@@ -2919,7 +2919,7 @@ Lo que la hace utilizable en una sala son pocos elementos: la **diapositiva** (*
 
 *Diagrama: **Las partes de una presentación como página.** Una diapositiva de Alimentos Ejemplo, «Al 73,3 % le gusta el sabor», con sus piezas señaladas: título que es el mensaje, gráfico de barras con los números sobre las barras, pie con la fuente («Datos de ejemplo»), botones «Anterior» y «Siguiente», indicador «Diapositiva 3 de 7» y panel de notas del orador (visible con la tecla N). A la derecha, la lista de atajos: flechas, Inicio, Fin y N.* ([ver el diagrama](https://aaramirez.github.io/artefactos-en-claude/11-presentaciones-y-herramientas-internas.html#11-diagrama-1))
 
-La ayuda de Anthropic también describe plantillas para presentaciones y documentos en el producto (entre ellas, Slides, que según la ayuda de diciembre de 2026 está en todos los planes). Esas plantillas y su edición directa se tratan en [«Claude de punta a punta»](https://aaramirez.github.io/funcionalidades-de-claude/temario.html); este curso se queda con la presentación como página, que es un artefacto que tú pides, pruebas e iteras como los demás.
+La ayuda de Anthropic también describe plantillas para presentaciones y documentos en el producto (entre ellas, Slides, que según la ayuda de diciembre de 2026 está en todos los planes). Esas plantillas y su edición directa se tratan en [«Claude de punta a punta»](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html); este curso se queda con la presentación como página, que es un artefacto que tú pides, pruebas e iteras como los demás.
 
 ### Práctica (en el navegador): Navega dos presentaciones públicas solo con el teclado
 
@@ -3580,7 +3580,7 @@ La idea clave: **Un artefacto sirve para probar la idea; cuando muchas personas 
 
 Durante trece capítulos, **Tomás Quintero** construyó casi todo con una sola herramienta: el **artefacto** (*artifact*, la página que Claude construye en la conversación). Funciona bien para probar y para compartir. Pero **Valeria Saavedra** acaba de pedirle tres cosas que el artefacto solo no hace cómodamente: que el tablero salga cada mes con las mismas reglas sin que él las reexplique, que lea las ventas directo de la hoja de la empresa y que haya un historial de quién cambió qué. Cada una tiene una herramienta. Este capítulo las presenta una por una, en lo justo para saber que existen y cuándo conviene cada una; el detalle de cada función está en otro curso.
 
-> **En la práctica.** Todo lo que sigue es el **mapa corto**. El curso hermano [«Claude de punta a punta»](https://aaramirez.github.io/funcionalidades-de-claude/temario.html) (en preparación) recorre cada función, los planes y la administración; aquí solo se ve cómo encajan con los artefactos. El producto cambia rápido: lo que dice cada sección sale de la ayuda y la documentación oficial de Anthropic a diciembre de 2026, y se enlaza para que lo compruebes.
+> **En la práctica.** Todo lo que sigue es el **mapa corto**. El curso hermano [«Claude de punta a punta»](https://aaramirez.github.io/funcionalidades-de-claude/) recorre cada función, los planes y la administración; aquí solo se ve cómo encajan con los artefactos. El producto cambia rápido: lo que dice cada sección sale de la ayuda y la documentación oficial de Anthropic a diciembre de 2026, y se enlaza para que lo compruebes.
 
 ## La caja de herramientas: cada una resuelve un tipo distinto de trabajo
 
@@ -3745,4 +3745,4 @@ La idea clave: **Los artefactos son la puerta de entrada: cuando la tarea se rep
 - [Ayuda de Anthropic: conectores (inglés)](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities) · referencia
 - [Documentación de Claude Code: presentación (inglés)](https://code.claude.com/docs/en/overview) · referencia
 - [Model Context Protocol: introducción (inglés)](https://modelcontextprotocol.io/docs/getting-started/intro) · referencia
-- [Claude de punta a punta: temario del curso](https://aaramirez.github.io/funcionalidades-de-claude/temario.html) · curso
+- [Claude de punta a punta: todas sus funcionalidades](https://aaramirez.github.io/funcionalidades-de-claude/) · curso

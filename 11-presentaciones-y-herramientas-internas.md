@@ -27,7 +27,7 @@ Lo que la hace utilizable en una sala son pocos elementos: la **diapositiva** (*
 
 *Diagrama: **Las partes de una presentación como página.** Una diapositiva de Alimentos Ejemplo, «Al 73,3 % le gusta el sabor», con sus piezas señaladas: título que es el mensaje, gráfico de barras con los números sobre las barras, pie con la fuente («Datos de ejemplo»), botones «Anterior» y «Siguiente», indicador «Diapositiva 3 de 7» y panel de notas del orador (visible con la tecla N). A la derecha, la lista de atajos: flechas, Inicio, Fin y N.* ([ver el diagrama](https://aaramirez.github.io/artefactos-en-claude/11-presentaciones-y-herramientas-internas.html#11-diagrama-1))
 
-La ayuda de Anthropic también describe plantillas para presentaciones y documentos en el producto (entre ellas, Slides, que según la ayuda de diciembre de 2026 está en todos los planes). Esas plantillas y su edición directa se tratan en [«Claude de punta a punta»](https://aaramirez.github.io/funcionalidades-de-claude/temario.html); este curso se queda con la presentación como página, que es un artefacto que tú pides, pruebas e iteras como los demás.
+La ayuda de Anthropic también describe plantillas para presentaciones y documentos en el producto (entre ellas, Slides, que según la ayuda de diciembre de 2026 está en todos los planes). Esas plantillas y su edición directa se tratan en [«Claude de punta a punta»](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html); este curso se queda con la presentación como página, que es un artefacto que tú pides, pruebas e iteras como los demás.
 
 ### Práctica (en el navegador): Navega dos presentaciones públicas solo con el teclado
 

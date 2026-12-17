@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 Durante trece capítulos, **Tomás Quintero** construyó casi todo con una sola herramienta: el **artefacto** (*artifact*, la página que Claude construye en la conversación). Funciona bien para probar y para compartir. Pero **Valeria Saavedra** acaba de pedirle tres cosas que el artefacto solo no hace cómodamente: que el tablero salga cada mes con las mismas reglas sin que él las reexplique, que lea las ventas directo de la hoja de la empresa y que haya un historial de quién cambió qué. Cada una tiene una herramienta. Este capítulo las presenta una por una, en lo justo para saber que existen y cuándo conviene cada una; el detalle de cada función está en otro curso.
 
-> **En la práctica.** Todo lo que sigue es el **mapa corto**. El curso hermano [«Claude de punta a punta»](https://aaramirez.github.io/funcionalidades-de-claude/temario.html) (en preparación) recorre cada función, los planes y la administración; aquí solo se ve cómo encajan con los artefactos. El producto cambia rápido: lo que dice cada sección sale de la ayuda y la documentación oficial de Anthropic a diciembre de 2026, y se enlaza para que lo compruebes.
+> **En la práctica.** Todo lo que sigue es el **mapa corto**. El curso hermano [«Claude de punta a punta»](https://aaramirez.github.io/funcionalidades-de-claude/) recorre cada función, los planes y la administración; aquí solo se ve cómo encajan con los artefactos. El producto cambia rápido: lo que dice cada sección sale de la ayuda y la documentación oficial de Anthropic a diciembre de 2026, y se enlaza para que lo compruebes.
 
 ## La caja de herramientas: cada una resuelve un tipo distinto de trabajo
 
@@ -180,4 +180,4 @@ La idea clave: **Los artefactos son la puerta de entrada: cuando la tarea se rep
 - [Ayuda de Anthropic: conectores (inglés)](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities) · referencia
 - [Documentación de Claude Code: presentación (inglés)](https://code.claude.com/docs/en/overview) · referencia
 - [Model Context Protocol: introducción (inglés)](https://modelcontextprotocol.io/docs/getting-started/intro) · referencia
-- [Claude de punta a punta: temario del curso](https://aaramirez.github.io/funcionalidades-de-claude/temario.html) · curso
+- [Claude de punta a punta: todas sus funcionalidades](https://aaramirez.github.io/funcionalidades-de-claude/) · curso
